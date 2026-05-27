@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useRouter } from 'next/router'
-import { supabase } from './lib/supabase'
+import { supabase } from '../lib/supabase'
 import Head from 'next/head'
 
 const s = {
