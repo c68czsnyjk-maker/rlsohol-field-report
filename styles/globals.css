@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: 'Georgia', serif;
+  background: #f8f7f4;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+input, select, textarea, button {
+  font-family: 'Georgia', serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
